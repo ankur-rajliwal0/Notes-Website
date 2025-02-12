@@ -1,0 +1,52 @@
+# Node.js dependencies
+node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
+yarn.lock
+
+# Build files (Frontend)
+dist/
+build/
+.vite/
+.vitepress/
+
+# Environment variables
+
+# Logs & Temp Files
+logs/
+*.log
+debug.log
+out.log
+error.log
+*.gz
+*.out
+*.pid
+*.seed
+*.sqlite
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.idea/
+*.swp
+*.swo
+*.swn
+
+# MongoDB data
+/data/db/
+dump/
+
+# PM2 process files
+pm2.log
+pm2.pid
+pm2.config.js
+
+# Uploads (if storing files locally)
+uploads/
+
+# React / Vite Cache
+.cache/
+.eslintcache
+node_modules/.cache
+config.bat
